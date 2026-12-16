@@ -11,7 +11,6 @@ I build the systems a business runs on, from customer portals with online paymen
 |---|---|---|---|
 | Fast, mobile-first sites that turn visits into sales. | Clients, sales, stock and appointments in one place. | Payments, WhatsApp, APIs and AI working on their own. | Old systems to modern tech without stopping the business. |
 
-`React` `TypeScript` `Node.js` `Express` `PostgreSQL` `MySQL` `MongoDB` `Linux` `Nginx` `Git`
 
 **[Let's start a project →](https://davidvaldezgramajo.com.ar/contacto)** &nbsp;·&nbsp; [Portfolio](https://davidvaldezgramajo.com.ar/portafolio) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/davidvaldezgramajo/)
 
