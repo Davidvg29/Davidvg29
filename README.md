@@ -1,148 +1,92 @@
-<div align="center">
-
-# Hi, I'm <span style="color:#8B8BF5">David</span>.
-
 <a href="https://davidvaldezgramajo.com.ar/">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=30&duration=2500&pause=1800&color=8B8BF5&center=true&vCenter=true&width=600&height=50&lines=Software+Developer.;Full+Stack+Developer.;I+automate+your+processes." alt="Software Developer. Full Stack Developer. I automate your processes." />
+  <img src="assets/hero.svg" width="100%" alt="Hi, I'm David. Full Stack Developer and Tech Lead. I build websites, custom systems and automate your processes." />
 </a>
 
-I build websites, systems, and automate your processes.<br/>
-Custom, user-friendly, and effective solutions to optimize your time and resources.
+<p>
+  <a href="https://davidvaldezgramajo.com.ar/contacto"><img src="https://img.shields.io/badge/Let's_start_a_project!-7C86FF?style=for-the-badge" alt="Let's start a project!" /></a>
+  <a href="https://davidvaldezgramajo.com.ar/portafolio"><img src="https://img.shields.io/badge/See_my_portfolio_→-141417?style=for-the-badge" alt="See my portfolio" /></a>
+  <a href="https://www.linkedin.com/in/davidvaldezgramajo/"><img src="https://img.shields.io/badge/LinkedIn-141417?style=for-the-badge&logo=linkedin&logoColor=7C86FF" alt="LinkedIn" /></a>
+</p>
 
-<br/>
-
-<a href="https://davidvaldezgramajo.com.ar/contacto"><img src="https://img.shields.io/badge/Let's_start_a_project!-8B8BF5?style=for-the-badge&logoColor=white" alt="Let's start a project!" /></a>
-<a href="https://davidvaldezgramajo.com.ar/"><img src="https://img.shields.io/badge/Website-18181b?style=for-the-badge&logo=googlechrome&logoColor=8B8BF5" alt="Website" /></a>
-<a href="https://www.linkedin.com/in/davidvaldezgramajo/"><img src="https://img.shields.io/badge/LinkedIn-18181b?style=for-the-badge&logo=linkedin&logoColor=8B8BF5" alt="LinkedIn" /></a>
-
-<br/><br/>
-
-💼 Currently at SAT &nbsp;&nbsp;·&nbsp;&nbsp; 📁 +17 projects &nbsp;&nbsp;·&nbsp;&nbsp; 📍 Tucumán, Argentina
-
-</div>
-
-<br/>
-
----
-
-<br/>
-
-<sub><b>PORTFOLIO</b></sub>
-
-## Explore my work and <span style="color:#8B8BF5">latest projects</span>
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://davidvaldezgramajo.com.ar/portafolio/proyecto/portal-autogestion-sat">
-        <img src="https://res.cloudinary.com/dxxte9caz/image/upload/v1761350923/Macbook-Air-aguasdeltucuman.com.ar_rt2anc.png" alt="Customer Self-Service Web Portal" width="100%" />
-      </a>
-      <sub><b>SAT</b></sub>
-      <h3>Customer Self-Service Web Portal</h3>
-      <p>Customers manage their properties, check their invoices and pay them online with Mercado Pago and Click de Pago.</p>
-      <code>React</code> <code>Node.js</code> <code>PostgreSQL</code> <code>Nginx</code>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://davidvaldezgramajo.com.ar/portafolio/proyecto/sisinsat">
-        <img src="https://res.cloudinary.com/dxxte9caz/image/upload/v1793901273/images%20portfolio%20dev/Macbook-Air-150.150.150.69_gkv8hb.png" alt="SISINSAT" width="100%" />
-      </a>
-      <sub><b>SAT</b></sub>
-      <h3>SISINSAT — Internal Management System</h3>
-      <p>Brings the operations of several departments together on a single platform, with role-based access.</p>
-      <code>React</code> <code>Node.js</code> <code>Express</code> <code>PostgreSQL</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://davidvaldezgramajo.com.ar/portafolio/proyecto/invita-facil">
-        <img src="https://res.cloudinary.com/dxxte9caz/image/upload/v1793972461/images%20portfolio%20dev/Macbook-Air-150.150.150.108_vzqggb.png" alt="Invita Fácil" width="100%" />
-      </a>
-      <sub><b>FREELANCE</b></sub>
-      <h3>Invita Fácil — Digital Invitations</h3>
-      <p>Create and share digital invitations for any event, and track guests' RSVPs from a dashboard.</p>
-      <code>React</code> <code>Redux</code> <code>Node.js</code> <code>Express</code>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://davidvaldezgramajo.com.ar/portafolio/proyecto/softvet">
-        <img src="https://res.cloudinary.com/dxxte9caz/image/upload/v1793966289/images%20portfolio%20dev/Macbook-Air-localhost_lfbecv.png" alt="Softvet" width="100%" />
-      </a>
-      <sub><b>FREELANCE</b></sub>
-      <h3>Softvet — Veterinary Management</h3>
-      <p>All-in-one system for veterinary clinics: patients, medical records, appointments, stock and sales.</p>
-      <code>React</code> <code>Zustand</code> <code>Express</code> <code>MySQL</code>
-    </td>
-  </tr>
-</table>
-
-<div align="center">
-
-<a href="https://davidvaldezgramajo.com.ar/portafolio"><img src="https://img.shields.io/badge/View_all_projects-8B8BF5?style=for-the-badge" alt="View all projects" /></a>
-
-</div>
-
-<br/>
-
----
-
-<br/>
-
-## How can I <span style="color:#8B8BF5">help you?</span>
-
-With complete solutions that combine design, functionality and security.
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🖥️ Websites and landing pages</h3>
-      <p>Fast sites that look great on mobile and are designed to turn visitors into messages or sales.</p>
-      <code>Responsive</code> <code>Basic SEO</code> <code>Contact form</code>
-    </td>
-    <td width="50%" valign="top">
-      <h3>📊 Custom systems</h3>
-      <p>Management tools tailored to the way your business works: clients, sales, stock or appointments in one place.</p>
-      <code>Users and roles</code> <code>Reports</code> <code>Backups</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>⚙️ Automation and integrations</h3>
-      <p>Repetitive tasks that run on their own and systems that talk to each other.</p>
-      <code>Online payments</code> <code>WhatsApp</code> <code>Automated reports</code>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🔧 Maintenance and support</h3>
-      <p>Updates, improvements and support to keep what you already have running and secure.</p>
-      <code>Updates</code> <code>Improvements</code> <code>Monitoring</code>
-    </td>
-  </tr>
-</table>
-
-<br/>
-
-### 🛠️ Tech stack
-
-<img src="https://skillicons.dev/icons?i=react,redux,js,html,css,tailwind,nodejs,express,postgres,mysql,mongodb,linux,nginx,git,github&theme=dark&perline=15" alt="Tech stack" />
+<sub>Are you a recruiter? <a href="https://www.linkedin.com/in/davidvaldezgramajo/">See my experience →</a></sub>
 
 <br/><br/>
 
----
+<img src="assets/title-about.svg" width="100%" alt="About me: Who I am and what I do" />
+
+I'm a **Full Stack Developer** and **Tech Lead** at Sociedad Aguas del Tucumán (SAT), where I build the systems the company runs on every day: customer portals with online payments, internal platforms shared across departments, and the modernization of legacy systems to current technology.
+
+I also work with businesses and entrepreneurs who need a digital solution but don't know where to start. I like to understand how a business really works before writing a line of code, because the best software is the one that fits the way people already work.
+
+- 🧠 I think in **processes, not just screens**: what's slow, what's manual, what breaks.
+- 🤝 I talk with **clients and developers** alike, and translate between them.
+- 🔒 I care about **security and code that someone else can pick up later**.
+- 📚 Currently going deeper into **AI applied to software development**.
 
 <br/>
 
-<div align="center">
+<img src="assets/title-services.svg" width="100%" alt="Services: How can I help you?" />
 
-## Your next big idea <span style="color:#8B8BF5">starts here</span>
-
-Do you have a project in mind or a problem that needs a digital solution? Let's talk.<br/>
-You don't need to have all the technical details sorted out to contact me.
+<img src="assets/services.svg" width="100%" alt="Websites and landing pages · Custom systems · Automation and integrations · Legacy modernization · Technical leadership · Maintenance and support" />
 
 <br/>
 
-<a href="https://davidvaldezgramajo.com.ar/contacto"><img src="https://img.shields.io/badge/Start_conversation-8B8BF5?style=for-the-badge" alt="Start conversation" /></a>
+<img src="assets/title-process.svg" width="100%" alt="Process: How we'll work together" />
 
-</div>
+<img src="assets/process.svg" width="100%" alt="01 Understand · 02 Plan · 03 Build · 04 Launch · 05 Support" />
 
 <br/>
+
+<img src="assets/title-stack.svg" width="100%" alt="Tech stack: Tools I build with" />
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,redux,ts,js,html,css,tailwind,vite,nodejs,express&theme=dark&perline=10" alt="React, Redux, TypeScript, JavaScript, HTML, CSS, Tailwind, Vite, Node.js, Express" /><br/>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,sequelize,linux,nginx,git,github,gitlab,postman&theme=dark&perline=10" alt="PostgreSQL, MySQL, MongoDB, Sequelize, Linux, Nginx, Git, GitHub, GitLab, Postman" />
+</p>
+
+<br/>
+
+<img src="assets/title-faq.svg" width="100%" alt="FAQ: Frequently asked questions" />
+
+<details>
+<summary><b>How can I ask for a quote or start a project?</b></summary>
+<br/>
+Write to me through the <a href="https://davidvaldezgramajo.com.ar/contacto">contact form</a> and tell me about your idea or problem. We'll talk it through and I'll send you a proposal with scope and timeline.
+</details>
+
+<details>
+<summary><b>How long does it take to have my website or system ready?</b></summary>
+<br/>
+It depends on the scope: a landing page is much faster than a custom system. Before starting, you'll have a clear timeline so you know what to expect.
+</details>
+
+<details>
+<summary><b>What happens when development is finished? Do you offer support?</b></summary>
+<br/>
+Yes. I offer maintenance and support so what we built keeps running, stays secure and can grow with your business.
+</details>
+
+<details>
+<summary><b>Do I need texts, images and photos ready before we start?</b></summary>
+<br/>
+No. We can start with what you have and complete the content along the way.
+</details>
+
+<details>
+<summary><b>Will my website look good on mobile?</b></summary>
+<br/>
+Yes. Everything I build is responsive and designed mobile-first.
+</details>
+
+<br/>
+
+<a href="https://davidvaldezgramajo.com.ar/contacto">
+  <img src="assets/cta.svg" width="100%" alt="Your next big idea starts here. Let's talk." />
+</a>
+
+<p align="center">
+  <a href="https://davidvaldezgramajo.com.ar/contacto"><img src="https://img.shields.io/badge/Start_conversation-7C86FF?style=for-the-badge" alt="Start conversation" /></a>
+</p>
 
 ---
 
@@ -151,39 +95,45 @@ You don't need to have all the technical details sorted out to contact me.
 
 <br/>
 
-<div align="center">
+<sub><b>SOBRE MÍ</b></sub>
 
 ## Hola, soy David.
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=30&duration=2500&pause=1800&color=8B8BF5&center=true&vCenter=true&width=600&height=50&lines=Desarrollador+de+Software.;Desarrollador+Full+Stack.;Automatizo+tus+procesos." alt="Desarrollador de Software. Desarrollador Full Stack. Automatizo tus procesos." />
+Soy **Desarrollador Full Stack** y **Tech Lead** en Sociedad Aguas del Tucumán (SAT), donde construyo los sistemas con los que la empresa trabaja todos los días: portales para clientes con pagos online, plataformas internas que comparten varios departamentos y la modernización de sistemas legados a tecnologías actuales.
 
-Construyo sitios web, sistemas y automatizo tus procesos.<br/>
-Soluciones a medida, fáciles de usar y efectivas, para optimizar tu tiempo y recursos.
+También trabajo con empresas y emprendedores que necesitan una solución digital pero no saben por dónde empezar. Me gusta entender cómo funciona realmente un negocio antes de escribir una línea de código, porque el mejor software es el que se adapta a la forma en que la gente ya trabaja.
 
-💼 Actualmente en SAT &nbsp;&nbsp;·&nbsp;&nbsp; 📁 +17 proyectos &nbsp;&nbsp;·&nbsp;&nbsp; 📍 Tucumán, Argentina
-
-</div>
-
-### Explorá mis trabajos y últimos proyectos
-
-| Proyecto | Descripción |
-|---|---|
-| [Portal Web de Autogestión](https://davidvaldezgramajo.com.ar/portafolio/proyecto/portal-autogestion-sat) | Los clientes de la SAT consultan y pagan sus facturas online con Mercado Pago y Click de Pago. |
-| [SISINSAT](https://davidvaldezgramajo.com.ar/portafolio/proyecto/sisinsat) | Sistema de gestión interna que reúne a varios departamentos en una sola plataforma, con accesos por rol. |
-| [Invita Fácil](https://davidvaldezgramajo.com.ar/portafolio/proyecto/invita-facil) | Invitaciones digitales para cualquier evento, con confirmación de asistencia en tiempo real. |
-| [Softvet](https://davidvaldezgramajo.com.ar/portafolio/proyecto/softvet) | Sistema integral para clínicas veterinarias: pacientes, historias clínicas, turnos, stock y ventas. |
-
-👉 [Ver todos los proyectos](https://davidvaldezgramajo.com.ar/portafolio)
+<sub><b>SERVICIOS</b></sub>
 
 ### ¿Cómo te ayudo?
 
 - 🖥️ **Sitios web y landing pages:** rápidos, que se ven bien en el celular y pensados para que el visitante te escriba o compre.
-- 📊 **Sistemas a medida:** herramientas de gestión adaptadas a cómo trabaja tu negocio.
-- ⚙️ **Automatización e integraciones:** tareas repetitivas que pasan a hacerse solas y sistemas que se conectan entre sí.
-- 🔧 **Mantenimiento y soporte:** actualizaciones, mejoras y soporte para que lo que ya tenés siga funcionando y seguro.
+- 📊 **Sistemas a medida:** clientes, ventas, stock o turnos en un solo lugar, con usuarios y roles.
+- ⚙️ **Automatización e integraciones:** pagos online, WhatsApp, APIs e IA para que lo repetitivo se haga solo.
+- 🏛️ **Modernización de sistemas legados:** pasar sistemas viejos a tecnología actual sin frenar la operación ni perder datos.
+- 🧭 **Liderazgo técnico:** arquitectura, revisión de código y buenas prácticas en equipo.
+- 🔧 **Mantenimiento y soporte:** actualizaciones, mejoras y monitoreo para que todo siga funcionando y seguro.
+
+<sub><b>PROCESO</b></sub>
+
+### Cómo vamos a trabajar
+
+**01 Entender** → **02 Planificar** → **03 Construir** → **04 Lanzar** → **05 Acompañar**
+
+<sub><b>FAQ</b></sub>
+
+### Preguntas frecuentes
+
+**¿Cómo pido un presupuesto?** Escribime desde el [formulario de contacto](https://davidvaldezgramajo.com.ar/contacto), lo charlamos y te mando una propuesta con alcance y tiempos.<br/>
+**¿Cuánto tarda?** Depende del alcance; antes de arrancar vas a tener un cronograma claro.<br/>
+**¿Ofrecés soporte?** Sí, mantenimiento y soporte para que lo que construimos siga funcionando y pueda crecer.<br/>
+**¿Necesito tener los textos y fotos listos?** No, arrancamos con lo que tengas y lo completamos en el camino.<br/>
+**¿Se va a ver bien en el celular?** Sí, todo lo que hago es responsive.
 
 ### Tu próxima gran idea empieza acá
 
-¿Tenés un proyecto en mente? 👉 [Iniciar conversación](https://davidvaldezgramajo.com.ar/contacto)
+¿Tenés un proyecto en mente o un problema que necesita una solución digital? No necesitás tener todos los detalles técnicos resueltos para contactarme.
+
+👉 [Iniciar conversación](https://davidvaldezgramajo.com.ar/contacto) &nbsp;·&nbsp; 👉 [Ver mi portafolio](https://davidvaldezgramajo.com.ar/portafolio)
 
 </details>
